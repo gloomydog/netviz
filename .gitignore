@@ -1,0 +1,24 @@
+# build output
+/build/
+build*/
+
+# CMake / compiler artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.o
+*.moc
+moc_*.cpp
+ui_*.h
+compile_commands.json
+
+# editor / IDE
+*.user
+.vscode/
+.cache/
+.idea/
+
+# AUR build leftovers
+pkg/
+src/
+*.pkg.tar.*

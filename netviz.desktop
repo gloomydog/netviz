@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=netviz
+GenericName=Network Status
+Comment=Visualize network status: WiFi, throughput, IP, DNS, VPN, firewall, ad blocking
+Exec=netviz
+Icon=network-wireless
+Terminal=false
+Categories=Network;Monitor;Qt;
+Keywords=network;dns;vpn;firewall;wifi;monitor;adblock;
